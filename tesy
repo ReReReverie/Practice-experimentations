@@ -1,0 +1,15 @@
+import calendar
+from datetime import date
+#import customtkinter
+#app = customtkinter.CTk()
+
+today=date.today()
+year=today.year
+month=today.month
+day=today.day
+
+calendar.weekday(year, month, day)
+print(calendar)
+
+
+#app.mainloop()
